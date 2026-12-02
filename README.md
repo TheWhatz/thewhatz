@@ -28,21 +28,11 @@
 
 <br/>
 
-<h1 align="center">My Github Stats 📈</h1>
-
-<br/>
-
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=thewhatz&show_icons=true&theme=monokai" alt="githubstats"/>&nbsp;&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thewhatz&theme=monokai&layout=compact" alt="githubstats"/></p>
-
 <h1 align="center"></h1>
-
-<br/>
 
 <h3 align="center">Connect with Me 🤝</h3>
 
 <p align="center"><a href="https://www.linkedin.com/in/chinnawat-kaewnongsang-a3775a28b/"><img align="center" alt="linkedin" src="https://img.shields.io/badge/Linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> &nbsp;&nbsp;&nbsp; <a href="mailto:chinnawatk@hotmail.com" ><img align="center" alt="email" src="https://img.shields.io/badge/chinnawatk@hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> &nbsp;&nbsp;&nbsp; <a href="https://www.github.com/TheWhatz" target="blank"><img align="center" alt="github" src="https://img.shields.io/badge/TheWhatz-100000?style=for-the-badge&logo=github&logoColor=white" /></a></p>
-
-<br/>
 
 <h3 align="center">Thanks You 🙏</h3>
 
