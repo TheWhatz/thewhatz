@@ -6,8 +6,6 @@
 <p align="center">🎶 Hobbies: Listening to music</p>
 <p align="center">😄 I love to coding</p>
 <p align="center">⚡ Fun fact: Have to touch some grass</p>
-   
-<br/>
 
 <h1 align="center">Languages and Tools 🛠</h1>
 
@@ -25,8 +23,6 @@
 
 <h3 align="center">Tools</h3>
 <p align="center"><img src="https://skillicons.dev/icons?i=docker,postman,git,figma,github,vscode" /></p>
-
-<br/>
 
 <h1 align="center"></h1>
 
